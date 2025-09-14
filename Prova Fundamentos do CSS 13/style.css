@@ -1,0 +1,41 @@
+/* ===== Seletor por TAG ===== */
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin: 15px;
+}
+
+/* ===== Seletor por ID ===== */
+#intro {
+    background-color: #ecf0f1;
+    padding: 15px;
+    border-left: 4px solid #3498db;
+}
+
+/* ===== Seletor por CLASSE ===== */
+.link-ref {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 10px 15px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.link-ref:hover {
+    background-color: #2980b9;
+}
+
+.img-web {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
